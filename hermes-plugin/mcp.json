@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "pinnfeed": {
+      "type": "streamable-http",
+      "url": "https://pinnfeed.io/mcp",
+      "headers": {
+        "Authorization": "Bearer ${PINNFEED_API_KEY}",
+        "User-Agent": "pinnfeed-hermes-plugin/1.0.0"
+      }
+    }
+  }
+}
