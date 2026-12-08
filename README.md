@@ -60,6 +60,9 @@ curl -s https://pinnfeed.io/mcp -H "Authorization: Bearer YOUR_KEY" -H "content-
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"get_drops","arguments":{"sport":"soccer","minutes":15}}}'
 ```
 
+## Agent plugin (Codex, Claude Code, Cursor, Agent Plugins 1.0)
+The repository root is an installable plugin bundle: `plugin.json` + `mcp.json` (Agent Plugins 1.0), `.codex-plugin/plugin.json`, `.claude-plugin/plugin.json`, `.mcp.json` and the `skills/pinnfeed` skill. It connects to `https://pinnfeed.io/mcp` with `Authorization: Bearer ${PINNFEED_API_KEY}`, so set `PINNFEED_API_KEY` before you enable it. No local code runs. A Hermes Agent package lives in [`hermes-plugin/`](hermes-plugin/).
+
 ## Security
 A key in a URL or chat is a secret: use a dedicated key per assistant and revoke it from the PinnFeed dashboard if it leaks.
 

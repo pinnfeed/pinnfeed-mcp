@@ -1,0 +1,28 @@
+{
+  "name": "pinnfeed",
+  "version": "1.0.0",
+  "description": "Pinnacle prematch and live odds with no-vig fair prices, recent price drops and closing odds, through PinnFeed's hosted MCP server. Read-only; needs a PinnFeed API key (free plan available).",
+  "author": {
+    "name": "PinnFeed",
+    "email": "support@pinnfeed.io",
+    "url": "https://pinnfeed.io"
+  },
+  "homepage": "https://pinnfeed.io/docs/mcp",
+  "repository": "https://github.com/pinnfeed/pinnfeed-mcp",
+  "license": "MIT",
+  "keywords": [
+    "pinnfeed",
+    "pinnacle",
+    "odds",
+    "sports-data",
+    "no-vig",
+    "closing-line-value",
+    "mcp",
+    "skills"
+  ],
+  "displayName": "PinnFeed",
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://pinnfeed.io/docs/mcp",
+  "supportUrl": "https://github.com/pinnfeed/pinnfeed-mcp/issues",
+  "privacyPolicyUrl": "https://pinnfeed.io/legal/privacy"
+}
