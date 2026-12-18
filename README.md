@@ -1,5 +1,7 @@
 # PinnFeed MCP server — live Pinnacle odds for AI assistants
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-pinnfeed-pinnfeed-mcp-2f7588a5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-pinnfeed-pinnfeed-mcp-2f7588a5)
+
 [PinnFeed](https://pinnfeed.io/?utm_source=github.com&utm_medium=referral&utm_campaign=mcp-repo) hosts a remote [Model Context Protocol](https://modelcontextprotocol.io) server so AI assistants (Claude, Claude Code, Cursor, VS Code Copilot, Codex CLI, ChatGPT) can read live and prematch Pinnacle odds, no-vig fair prices, price drops and closing lines.
 
 PinnFeed is an independent service, not affiliated with Pinnacle.
